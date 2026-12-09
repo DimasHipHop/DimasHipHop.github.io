@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["XG2ZUM966M.com.dmitriishulepov.visionclaude"],
+        "components": [{ "/": "/visionclaude*" }]
+      }
+    ]
+  }
+}
